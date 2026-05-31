@@ -1,0 +1,17 @@
+<div *ngIf="products.length === 0" class="empty">
+
+  <h1>!</h1>
+
+  <p>No hay productos para mostrar</p>
+
+</div>
+
+<div *ngIf="products.length > 0">
+
+  <app-product-card
+    *ngFor="let product of products"
+    [product]="product"
+  >
+  </app-product-card>
+
+</div>

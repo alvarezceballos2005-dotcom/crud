@@ -1,0 +1,24 @@
+<div class="form-container">
+
+  <label>Nombre</label>
+
+  <input
+    type="text"
+    [(ngModel)]="name"
+  >
+
+  <label>Precio</label>
+
+  <input
+    type="number"
+    [(ngModel)]="price"
+  >
+
+  <button
+    (click)="createProduct()"
+    [disabled]="name === '' || price <= 0"
+  >
+    Crear
+  </button>
+
+</div>
